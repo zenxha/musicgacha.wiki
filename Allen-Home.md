@@ -1,1 +1,0 @@
-Welcome to Allen's Github Pages! Use the right sidebar to navigate between the pages
