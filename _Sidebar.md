@@ -1,4 +1,4 @@
 ## Home
 - Home Page
-## Individual
-- Allen Page
+## Group 
+- Project Theme
