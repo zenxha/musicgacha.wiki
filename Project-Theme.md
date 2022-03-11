@@ -11,11 +11,14 @@
 ## Team roles
 
 OO/Scrum Master: Allen
-Front-end: Komay
+Front-end: Sam 
 Deployement: Chris
 Git: Caleb
-Backend:Sam
+Backend:Komay
 
 
 ## Fire Wireframe
 [Link](https://docs.google.com/drawings/d/1P2ML0Y_km3a5HOfutYesQBR4NQzErJmFBnSVdPxDsAE/edit?usp=sharing)
+
+## Project Owner
+- Mr. Eckman 
