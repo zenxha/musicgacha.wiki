@@ -12,15 +12,14 @@
 
 ## Team roles
 
-OO/Scrum Master: Allen
+- OO/Scrum Master: Allen
+- Front-end: Sam
 
-Front-end: Sam
+- Deployement: Chris
 
-Deployement: Chris
+- Git: Caleb
 
-Git: Caleb
-
-Backend: Komay
+- Backend: Komay
 
 
 ## Fire Wireframe
