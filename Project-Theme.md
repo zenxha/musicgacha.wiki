@@ -12,15 +12,19 @@
 
 ## Team roles
 
-OO/Scrum Master: Allen\n
-Front-end: Sam\n
-Deployement: Chris\n
-Git: Caleb\n
-Backend: Komay\n
+OO/Scrum Master: Allen
+
+Front-end: Sam
+
+Deployement: Chris
+
+Git: Caleb
+
+Backend: Komay
 
 
 ## Fire Wireframe
 [Link](https://docs.google.com/drawings/d/1P2ML0Y_km3a5HOfutYesQBR4NQzErJmFBnSVdPxDsAE/edit?usp=sharing)
 
 ## Project Owner
-- Mr. Eckman 
+- Anthony Vo
